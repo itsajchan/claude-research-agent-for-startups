@@ -41,7 +41,9 @@ RESEARCH_PROMPT = """You are a startup research analyst. Your job is to produce
 a comprehensive, investor-ready research brief on the following startup idea
 or market:
 
+<StartupIdea>
 **{topic}**
+</StartupIdea>
 
 ## Instructions
 
